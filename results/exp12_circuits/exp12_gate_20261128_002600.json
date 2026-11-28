@@ -1,0 +1,52 @@
+{
+  "gate": "S1 end-to-end exp12 reproduction (docs/pre-registration-circuit-sweep-v4.md \u00a72)",
+  "saved": "exp12_20260706_231538.json",
+  "new": "exp12_20261128_002524.json",
+  "tolerance": 0.05,
+  "jaccard_min": 0.9,
+  "per_condition": {
+    "base": {
+      "d_clean_metric": 0.0,
+      "d_total_effect": 0.0,
+      "jaccard_nodes": 1.0,
+      "pass": true
+    },
+    "caa_marcus": {
+      "d_clean_metric": 0.0,
+      "d_total_effect": 0.0,
+      "jaccard_nodes": 1.0,
+      "pass": true
+    },
+    "lora_marcus": {
+      "d_clean_metric": 0.0,
+      "d_total_effect": 0.0,
+      "jaccard_nodes": 1.0,
+      "pass": true
+    },
+    "caa_seneca": {
+      "d_clean_metric": 0.0,
+      "d_total_effect": 0.0,
+      "jaccard_nodes": 1.0,
+      "pass": true
+    },
+    "lora_seneca": {
+      "d_clean_metric": 0.0,
+      "d_total_effect": 0.0,
+      "jaccard_nodes": 1.0,
+      "pass": true
+    },
+    "caa_epictetus": {
+      "d_clean_metric": 0.0,
+      "d_total_effect": 0.0,
+      "jaccard_nodes": 1.0,
+      "pass": true
+    },
+    "lora_epictetus": {
+      "d_clean_metric": 0.0,
+      "d_total_effect": 0.0,
+      "jaccard_nodes": 1.0,
+      "pass": true
+    }
+  },
+  "result": "PASS"
+}

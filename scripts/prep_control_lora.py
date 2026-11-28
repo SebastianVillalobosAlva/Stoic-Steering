@@ -9,6 +9,12 @@ from the procedure. See docs/pre-registration-v3.md §4.
 What "matched" means here, made explicit:
 
 - **Same count.** 53 examples, exactly as each philosopher adapter had.
+  **Superseded (2026-11-28), kept as a receipt.** The philosopher adapters did
+  not train on 53 examples. The clean-adapter Colab run (Drive notebook
+  `Untitled8.ipynb`, saved 2026-06-30) printed 437 / 540 / 123 clean chunks and
+  ran 84 / 102 / 24 weight updates (batch 2, grad-accum 8). This control ran 53
+  examples and 81 updates (batch 2, accum 1). It is matched on weight updates to
+  Marcus, not on text. See docs/decisions.md 2026-11-28.
 - **Same length distribution**, not merely the same mean. Each target length is
   filled by the closest unused candidate chunk, so the achieved distribution
   tracks the target's shape rather than only its average.

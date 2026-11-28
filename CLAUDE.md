@@ -289,6 +289,11 @@ register reaching the choice through the option's wording.
    circuit-level (±0.003–0.015); LoRA moves decision (judge-free, exact) plus
    style + content (single merged-adapter judge eval, not seed-tested). Circuit
    topology predicted the split before behavior showed it.
+   → **"Predicted before behavior showed it" SUPERSEDED 2026-11-28.** No file
+   shows that order (Exp 12 ran 2026-07-06, the LoRA dilemma fixture is dated
+   2026-07-01). Say the circuit ordering *agrees with* the behavioral split on
+   one item. Receipt in
+   `results/README.md` Exp 12 finding 3.
    → **NARROWED 2026-07-31 by the v4 powered eval (n=100).** The decision claim
    as stated is now an overclaim. Seneca's v2 shift (+0.1345 log-odds, t=2.34 on
    40 items) collapsed to t=0.21 on 100, and what survives is a **phrasing**
