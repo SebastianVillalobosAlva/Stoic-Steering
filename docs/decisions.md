@@ -12,6 +12,42 @@ newest first.
 
 ---
 
+## 2026-11-28 — Training dose of the clean adapters is on record. Dose is reported three ways.
+
+**Decision.** The clean adapters' training run is the Colab notebook
+`Untitled8.ipynb` in Sebastian's Drive (created 2026-06-29, last saved
+2026-06-30). Its saved output is the training record. "Dose" is reported as
+examples, tokens kept and weight updates side by side, with no single one
+declared canonical. Delegated by Sebastian to Claude on 2026-11-27 ("go for
+it"). Supersedes audit S1-4's open status (Branch A of resolution Draft d).
+
+| Adapter | Examples | Weight updates | Batch × accum | Seed | Final logged loss |
+|---|---|---|---|---|---|
+| Marcus (clean) | 437 | 84 | 2 × 8 | 0 | 0.886432 (step 80) |
+| Seneca (clean) | 540 | 102 | 2 × 8 | 0 | 1.299916 (step 100) |
+| Epictetus (clean) | 123 | 24 | 2 × 8 | 0 | 0.446337 (step 20) |
+| control_nonphil | 53 | 81 | 2 × 1 | 42 | from `trainer_state.json` |
+| control_neutral | 53 | 81 | 2 × 1 | 42 | from `trainer_state.json` |
+
+Tokens kept (≤512) from `audit/2026-11-02_resolution.md` item 1: Seneca
+130,613, Marcus 72,024, Epictetus 9,314, control_nonphil 7,253,
+control_neutral 14,556.
+
+**Why.** "Exceeds both controls" is load-bearing in the v4 verdict, and the
+controls match the philosopher adapters on one dose measure only. By weight
+updates they sit near Marcus (81 vs 84), below Seneca (102) and above Epictetus
+(24). By tokens they are 10–18× smaller than Seneca and Marcus. Choosing one
+measure now, after the v4 result is known, would be post-hoc.
+
+**Cost.** The notebook holds no weights, so it is not hash-matched to the
+frozen adapters. The match rests on the chunk counts, the update counts sitting
+inside the audit's predicted ranges, and run times that agree with the adapter
+save-time gaps. An export of the notebook's code and text output is at
+`docs/records/clean-adapter-training-colab-2026-06-30.md`. The recipe also differs from the controls in
+accumulation, fp16 and seed (resolution N-2), which stays disclosed.
+
+---
+
 ## 2026-10-16 — Supersedes the 2026-07-27 "New blocker" entry
 
 The hardcoded ModelLens path in exp12_circuit_analysis.py was replaced with importlib.util.find_spec plus a sibling fallback in commit fe0a38f (2026-07-28). The harness runs; a full end-to-end exp12 re-run through the fixed import is still pending.

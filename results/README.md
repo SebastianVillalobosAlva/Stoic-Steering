@@ -60,6 +60,11 @@ This strengthens rather than weakens the decision-level story: the CAA-flat
 decision result (Stage 2) is measured on logits, immune to the artifact, and
 stands.
 
+> **Superseded in part (2026-11-28).** "Byte-identical" holds for only 2/12
+> (Marcus), 5/12 (Seneca) and 6/12 (Epictetus) prompts in
+> `stage3_content_judge/content_20260704_192154.json`. The null-at-content
+> conclusion stands. See the receipt in `docs/measurement-artifact.md`.
+
 JSONs: `stage3_content_judge/content_20260704_192154.json` (greedy),
 `content_sampled_20260705_001353.json` (sampled).
 
@@ -171,6 +176,14 @@ Findings:
    *compresses* (−8.97 → −6.73) even as it chooses the Stoic option more. (Single item, ctrl_03. The Seneca-largest ordering is supported at the median in the 10-item Exp 12c sweep: 0.386 vs 0.174.)
 3. The "circuit topology predicts the behavioral split" claim now
    rests on `discover_circuit` with a content metric and clean adapters.
+
+   > **Superseded (2026-11-28).** Kept as a receipt. No file in this repo shows
+   > the circuit result was obtained before the behavioral split was known, and
+   > Exp 12 ran on 2026-07-06, after the LoRA dilemma result existed (fixture
+   > `dilemma_eval_20260701_140942.json`, Stage 4 re-run 2026-07-05). The defensible
+   > statement is that the circuit ordering on `ctrl_03` *agrees with* the
+   > behavioral ordering on one item. It is not a prediction. Source:
+   > `audit/2026-11-02_resolution.md` N-4.
 
 Note: ModelLens's `_capture_activations` had a closure bug that made
 activation patching unrunnable; fixed upstream (ModelLens `44d9b77`) and run

@@ -44,6 +44,17 @@ Same frozen steering vectors (cosine 1.0000 to the reference `.pt`), same judge
 At coeff 0.11 the steered greedy output is byte-identical to baseline (greedy text
 only visibly changes at coeff ≥ 1.0), so the residual is judge noise.
 
+> **Superseded in part (2026-11-28).** The sentence above is kept as a receipt.
+> The byte-identical part is wrong for most pairs. In
+> `results/stage3_content_judge/content_20260704_192154.json` the steered and
+> baseline greedy texts are identical for 2/12 prompts (Marcus), 5/12 (Seneca)
+> and 6/12 (Epictetus), so 23 of 36 pairs differ. "So the residual is judge
+> noise" therefore does not follow. What still holds is the correction itself:
+> the +0.41 to +0.77 effect is gone under matched decoding. All three greedy
+> means are negative with ±1σ excluding zero, and the sampled arms are within
+> noise of zero. Source: `audit/2026-11-01_followup-audit.md` S1-2,
+> `audit/2026-11-02_resolution.md` item 2.
+
 **Style / register effect** — stylistic-authenticity delta, canonical clean
 configs, matched decoding, a fixed ≥2σ survival rule (the verdict does not depend on it: the effect is ≈0):
 
